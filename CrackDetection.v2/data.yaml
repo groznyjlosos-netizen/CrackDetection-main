@@ -1,0 +1,11 @@
+# Dataset configuration
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 1
+
+# Class names
+names: ['crack']

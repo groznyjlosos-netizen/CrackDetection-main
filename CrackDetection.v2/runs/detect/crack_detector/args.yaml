@@ -1,8 +1,8 @@
 task: detect
 mode: train
 model: yolov8n.pt
-data: C:\Users\Admin\Desktop\CrackDetection-main\CrackDetection\dataset\data.yaml
-epochs: 20
+data: C:\Users\Admin\Desktop\CrackDetection-main-main\CrackDetection.v2\dataset\data.yaml
+epochs: 1
 time: null
 patience: 5
 batch: 4
@@ -103,4 +103,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: botsort.yaml
-save_dir: C:\Users\Admin\Desktop\CrackDetection-main\CrackDetection\runs\detect\crack_detector
+save_dir: C:\Users\Admin\Desktop\CrackDetection-main-main\CrackDetection.v2\runs\detect\crack_detector

@@ -6,7 +6,7 @@ def get_project_root():
 print("=== ИСПРАВЛЕНИЕ ПУТЕЙ ДАННЫХ ===") 
  
 project_root = get_project_root() 
-data_yaml_path = os.path.join(project_root, 'dataset', 'data.yaml') 
+data_yaml_path = os.path.join(project_root, 'data.yaml') 
  
 print(f"📁 Корневая папка проекта: {project_root}") 
  

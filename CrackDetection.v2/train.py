@@ -69,7 +69,7 @@ def main():
             data=data_yaml_path, 
             epochs=20, 
             imgsz=416, 
-            batch=4, 
+            batch=32, 
             device=device, 
             workers=0, 
             patience=5, 
